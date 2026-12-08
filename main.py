@@ -14,8 +14,8 @@ from telegram.ext import (
 )
 
 # تنظیمات از Environment Variables هاست
-BOT_TOKEN = os.environ.get("BOT_TOKEN")
-GROUP_CHAT_ID = os.environ.get("GROUP_CHAT_ID")
+BOT_TOKEN = os.environ.get("9299847763:AAHK9BSAiztv9Y_0v02Er_vSZJQGbZuxdF0")
+GROUP_CHAT_ID = os.environ.get("-5108868399")
 
 if not BOT_TOKEN:
     raise ValueError("BOT_TOKEN تنظیم نشده است. آن را در Environment Variables هاست وارد کنید.")
